@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water and steel: five scroll motion rules</title>
+<meta name="description" content="Five rules for scroll motion on a dark product page, each with a short clip.">
+<meta property="og:title" content="Water and steel: five scroll motion rules">
+<meta property="og:description" content="The product holds still, the page moves around it, and a fast flick never waits on an animation.">
+<meta property="og:image" content="https://scrollmotionstudies.github.io/scroll-study-water-steel/rules/clips/03-one-accent-last.jpg">
+<style>
+  :root{--ink-0:#07090b;--ink-2:#12161a;--ink-3:#181d22;--steel-1:#e6eaee;--steel-2:#a9b2bb;--steel-3:#6c7680;--steel-4:#3a424a;
+        --line:rgba(170,185,200,.10);--accent:#7fc8dc}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--ink-0);color:var(--steel-1);font-family:Inter,"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+  body{min-height:100vh}
+  a{color:var(--steel-1);text-decoration:underline;text-decoration-color:var(--steel-4);text-underline-offset:3px}
+  a:hover{text-decoration-color:var(--steel-2)}
+  .wrap{width:min(1120px,100% - 48px);margin:0 auto}
+  header{padding:clamp(72px,14vh,160px) 0 clamp(40px,8vh,96px)}
+  .kicker{font:500 13px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--steel-3)}
+  h1{margin-top:22px;font-weight:600;font-size:clamp(38px,6vw,76px);line-height:1.03;letter-spacing:-.03em;max-width:14ch}
+  .lede{margin-top:24px;font-size:clamp(17px,1.6vw,21px);line-height:1.55;color:var(--steel-2);max-width:44ch}
+  .meta{margin-top:28px;font-size:15px;color:var(--steel-3)}
+  .meta a{color:var(--steel-2)}
+  .rule{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(24px,4vw,64px);align-items:center;
+        padding:clamp(48px,9vh,104px) 0;border-top:1px solid var(--line)}
+  .num{font:500 14px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.14em;color:var(--steel-3)}
+  .num b{color:var(--steel-2);font-weight:500}
+  h2{margin-top:18px;font-weight:600;font-size:clamp(28px,3.2vw,44px);line-height:1.06;letter-spacing:-.025em}
+  .rule p{margin-top:16px;font-size:clamp(16px,1.3vw,19px);line-height:1.55;color:var(--steel-2);max-width:34ch}
+  .rule p.watch{margin-top:20px;font-size:14px;line-height:1.5;color:var(--steel-3)}
+  figure{position:relative;border:1px solid rgba(190,205,220,.12);border-radius:14px;overflow:hidden;background:var(--ink-2);
+         box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 40px 80px -30px rgba(0,0,0,.8)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--ink-0)}
+  .rule.last h2{color:var(--steel-1)}
+  .rule.last .num b{color:var(--accent)}
+  footer{border-top:1px solid var(--line);padding:48px 0 72px;font-size:14px;line-height:1.6;color:var(--steel-3)}
+  footer p+p{margin-top:8px}
+  footer a{color:var(--steel-2)}
+  @media (max-width:820px){
+    .rule{grid-template-columns:1fr}
+    .rule figure{order:2}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="kicker">Scroll motion study &middot; Nov 22, 2026</div>
+  <h1>Water and steel: five motion rules</h1>
+  <p class="lede">The product holds still, the page moves around it, and a fast flick never waits on an animation.</p>
+  <p class="meta"><a href="../">Open the study and scroll it yourself</a> &middot; <a href="../water-steel-study-2026-11-22.mp4">Watch the full 9-second clip</a></p>
+</header>
+
+<main class="wrap">
+  <section class="rule" id="steel-holds">
+    <div>
+      <div class="num"><b>01</b> / 05</div>
+      <h2>Steel holds.</h2>
+      <p>The product stays put while the story moves around it.</p>
+      <p class="watch">In the clip: the card is pinned and never moves. Its inner state steps rigidly, with no bounce or overshoot.</p>
+    </div>
+    <figure><video src="clips/01-steel-holds.mp4" poster="clips/01-steel-holds.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: the product card stays pinned while the page scrolls past it"></video></figure>
+  </section>
+
+  <section class="rule" id="water-moves">
+    <div>
+      <div class="num"><b>02</b> / 05</div>
+      <h2>Water moves.</h2>
+      <p>Backgrounds and transitions get the fluid motion. The interface never does.</p>
+      <p class="watch">In the clip: the background lines and tint drift and change shape from chapter to chapter, and keep drifting after the scroll stops.</p>
+    </div>
+    <figure><video src="clips/02-water-moves.mp4" poster="clips/02-water-moves.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: the background lines drift and reshape while the interface stays still"></video></figure>
+  </section>
+
+  <section class="rule" id="one-accent-last">
+    <div>
+      <div class="num"><b>03</b> / 05</div>
+      <h2>One accent, last.</h2>
+      <p>One color, on one thing, and it lands after everything else settles.</p>
+      <p class="watch">In the clip: the selected row lands first, then the single ice-blue accent arrives, and nowhere else.</p>
+    </div>
+    <figure><video src="clips/03-one-accent-last.mp4" poster="clips/03-one-accent-last.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: a row is selected, then one accent color arrives on it"></video></figure>
+  </section>
+
+  <section class="rule" id="measured-in-scroll">
+    <div>
+      <div class="num"><b>04</b> / 05</div>
+      <h2>Measured in scroll, not time.</h2>
+      <p>Every change is tied to scroll position, not a timer.</p>
+      <p class="watch">In the clip: the scroll stops halfway and the reveal stops halfway with it, then runs backward when the scroll does.</p>
+    </div>
+    <figure><video src="clips/04-measured-in-scroll.mp4" poster="clips/04-measured-in-scroll.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: a reveal pauses and reverses exactly with the scroll"></video></figure>
+  </section>
+
+  <section class="rule last" id="thumb">
+    <div>
+      <div class="num"><b>05</b> / 05</div>
+      <h2>If a thumb can outrun it, it never hides content.</h2>
+      <p>On a fast flick, every reveal snaps to its finished, readable state.</p>
+      <p class="watch">In the clip: a slow drag, then a fast flick. Everything lands finished. Motion sits on top of the content; it never decides when you get to read it.</p>
+    </div>
+    <figure><video src="clips/05-thumb-outrun.mp4" poster="clips/05-thumb-outrun.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: after a fast flick every element is already finished and readable"></video></figure>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Each clip is rendered frame by frame from <a href="../">the study page</a> with <a href="https://github.com/scrollmotionstudies/scroll-study-water-steel/blob/main/rules/record_rules.py">record_rules.py</a>.</p>
+  <p>&copy; 2026. All rights reserved. You're welcome to study it and learn from it; please ask before reusing it. <a href="https://github.com/scrollmotionstudies/scroll-study-water-steel">Source on GitHub</a></p>
+</footer>
+
+<script>
+// Clips play only while on screen, and never on their own when reduced motion is requested.
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  var mq=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)');
+  function reduced(){return mq&&mq.matches}
+  if(!('IntersectionObserver' in window)){ if(!reduced()) vids.forEach(function(v){v.autoplay=true;v.play&&v.play().catch(function(){})}); return; }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      var v=e.target;
+      if(e.isIntersecting && !reduced()){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); }
+      else if(!e.isIntersecting){ v.pause(); }
+    });
+  },{threshold:0.35});
+  vids.forEach(function(v){io.observe(v)});
+  if(mq&&mq.addEventListener) mq.addEventListener('change',function(){ if(reduced()) vids.forEach(function(v){v.pause()}); });
+})();
+</script>
+</body>
+</html>

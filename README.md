@@ -12,10 +12,15 @@ A single-page scroll motion study, first made November 22, 2026. Watch the 9-sec
 - **Measured in scroll, not time.** Every change is tied to scroll position, not a timer.
 - **If a thumb can outrun it, it never hides content.** On a fast flick, every reveal snaps to its finished, readable state. Motion sits on top of the content; it never decides when you get to read it.
 
+## The rules page
+
+`rules/` is a one-page guide to the five rules, each with its own short clip rendered from the study: https://scrollmotionstudies.github.io/scroll-study-water-steel/rules/
+
 ## Files
 
 - `index.html` is the study itself, with no dependencies.
 - `record.py` renders the page frame by frame in headless Chromium (Playwright) at 1920x1080 and 60 fps, then encodes H.264 with ffmpeg.
 - `stills/` holds three frames from the start, middle and end.
+- `rules/record_rules.py` renders the five per-rule clips (720p H.264) and their poster stills into `rules/clips/`.
 
 © 2026. All rights reserved. You're welcome to study it and learn from it; please ask before reusing it.
