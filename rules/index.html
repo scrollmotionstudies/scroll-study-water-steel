@@ -74,6 +74,10 @@
   #system-video{transition:opacity .18s ease}
   #system-video.is-switching{opacity:0}
   @media (prefers-reduced-motion:reduce){#system-video,.theme-toggle button{transition:none}}
+  .waitlist{border-top:1px solid var(--line);padding:clamp(40px,7vh,72px) 0}
+  .waitlist p{margin-top:16px;font-size:clamp(17px,1.6vw,21px);line-height:1.55;color:var(--steel-2);max-width:44ch}
+  .waitlist p.waitlist-link{margin-top:14px;font-size:15px}
+  .waitlist a{color:var(--steel-1)}
 </style>
 </head>
 <body>
@@ -81,7 +85,7 @@
   <div class="kicker">Scroll motion study &middot; Nov 22, 2026</div>
   <h1>Water and steel: five motion rules</h1>
   <p class="lede">The product holds still, the page moves around it, and a fast flick never waits on an animation.</p>
-  <p class="meta"><a href="../">Open the study and scroll it yourself</a> &middot; <a href="../water-steel-study-2026-11-22.mp4">Watch the full 9-second clip</a></p>
+  <p class="meta"><a href="../">Open the study and scroll it yourself</a> &middot; <a href="../water-steel-study-2026-11-22.mp4">Watch the full 9-second clip</a> &middot; <a href="https://waterandsteel.oxb23.com">Join the waitlist</a></p>
 </header>
 
 <main class="wrap">
@@ -180,6 +184,12 @@
 </main>
 
 <p class="wrap handoff">Every scroll section must have a defined start, end, and hand-off.</p>
+
+<section class="wrap waitlist" id="waitlist">
+  <div class="kicker">Waitlist</div>
+  <p>Early access to the Water &amp; Steel rulebook.</p>
+  <p class="waitlist-link"><a href="https://waterandsteel.oxb23.com">Join the waitlist</a></p>
+</section>
 
 <footer class="wrap">
   <p>Each clip is rendered frame by frame from <a href="../">the study page</a> with <a href="https://github.com/scrollmotionstudies/scroll-study-water-steel/blob/main/rules/record_rules.py">record_rules.py</a>.</p>

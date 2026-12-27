@@ -44,6 +44,8 @@ Every scroll section must have a defined start, end, and hand-off.
 
 The system clip at the top of that page has a Dark / Light toggle. Dark is the default. Light plays the same 14.5-second sequence on a light canvas: [five-rules-system-light.mp4](rules/clips/five-rules-system-light.mp4).
 
+The rules page links to the waitlist for early access to the Water & Steel rulebook: https://waterandsteel.oxb23.com
+
 ## Files
 
 - `index.html` is the study itself, with no dependencies.
