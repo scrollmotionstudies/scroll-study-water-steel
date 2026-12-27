@@ -49,6 +49,18 @@
     .rule figure{order:2}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  .why{border-top:1px solid var(--line);padding:clamp(48px,9vh,104px) 0}
+  .why h2{margin-top:18px;font-size:clamp(28px,3.2vw,44px)}
+  .why-lede{margin-top:18px;font-size:clamp(17px,1.6vw,21px);line-height:1.55;color:var(--steel-2);max-width:46ch}
+  .limits{list-style:none;margin-top:28px;border-top:1px solid var(--line);max-width:62ch}
+  .limits li{padding:14px 0;border-bottom:1px solid var(--line);font-size:clamp(15px,1.2vw,17px);line-height:1.5;color:var(--steel-2)}
+  .limits li b{color:var(--steel-1);font-weight:500}
+  .why-close{margin-top:24px;font-size:clamp(16px,1.3vw,19px);line-height:1.55;color:var(--steel-2);max-width:46ch}
+  .rule p.explains{margin-top:18px;font-size:15px;line-height:1.5;color:var(--steel-2);max-width:38ch}
+  .rule p.explains span,.rule .ask span{display:block;margin-bottom:8px;font:500 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--steel-3)}
+  .rule .ask{margin-top:16px}
+  .rule .ask code{display:block;font:400 13px/1.5 "IBM Plex Mono",ui-monospace,monospace;color:var(--steel-1);background:var(--ink-2);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
 </style>
 </head>
 <body>
@@ -71,12 +83,28 @@
     <figure><video src="clips/five-rules-system.mp4" poster="clips/five-rules-system.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: the five rules run back to back as one continuous system"></video></figure>
   </section>
 
+  <section class="why" id="rulebook-not-menu">
+    <div class="num"><b>The difference</b></div>
+    <h2>Why a rulebook, not a style menu.</h2>
+    <p class="why-lede">A style menu hands you dozens of moods and effects. A rulebook sets limits.</p>
+    <ul class="limits">
+      <li><b>What stays still.</b> The product holds its place.</li>
+      <li><b>What moves.</b> Backgrounds and transitions, not the interface.</li>
+      <li><b>When one accent lands.</b> After everything else has settled, on the one thing that matters.</li>
+      <li><b>A calm no-motion fallback.</b> For anyone who wants it, and for anyone who scrolls fast.</li>
+      <li><b>The product stays the hero.</b> Motion explains it. It does not compete with it.</li>
+    </ul>
+    <p class="why-close">A menu offers choices. A rulebook decides what is allowed.</p>
+  </section>
+
   <section class="rule" id="steel-holds">
     <div>
       <div class="num"><b>01</b> / 05</div>
       <h2>Steel holds.</h2>
       <p>The product stays put while the story moves around it.</p>
       <p class="watch">In the clip: the card is pinned and never moves. Its inner state steps rigidly, with no bounce or overshoot.</p>
+      <p class="explains"><span>What it explains:</span>The product is the thing to watch. Holding it still keeps it the hero while the story moves around it.</p>
+      <p class="ask"><span>Ask your AI:</span><code>Pin the product in place and keep it still while the story scrolls around it. Step its inner state rigidly, with no bounce or overshoot.</code></p>
     </div>
     <figure><video src="clips/01-steel-holds.mp4" poster="clips/01-steel-holds.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: the product card stays pinned while the page scrolls past it"></video></figure>
   </section>
@@ -87,6 +115,8 @@
       <h2>Water moves.</h2>
       <p>Backgrounds and transitions get the fluid motion. The interface never does.</p>
       <p class="watch">In the clip: the background lines and tint drift and change shape from chapter to chapter, and keep drifting after the scroll stops.</p>
+      <p class="explains"><span>What it explains:</span>Movement belongs to the setting. The background can flow, and the interface stays still and readable.</p>
+      <p class="ask"><span>Ask your AI:</span><code>Give backgrounds and transitions the fluid motion. Do not animate the interface with that fluid motion.</code></p>
     </div>
     <figure><video src="clips/02-water-moves.mp4" poster="clips/02-water-moves.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: the background lines drift and reshape while the interface stays still"></video></figure>
   </section>
@@ -97,6 +127,8 @@
       <h2>One accent, last.</h2>
       <p>One color, on one thing, and it lands after everything else settles.</p>
       <p class="watch">In the clip: the selected row lands first, then the single ice-blue accent arrives, and nowhere else.</p>
+      <p class="explains"><span>What it explains:</span>One thing matters most. The accent arrives last, on that one thing, after the rest has settled.</p>
+      <p class="ask"><span>Ask your AI:</span><code>Use one accent color on one element, and bring it in only after everything else has settled.</code></p>
     </div>
     <figure><video src="clips/03-one-accent-last.mp4" poster="clips/03-one-accent-last.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: a row is selected, then one accent color arrives on it"></video></figure>
   </section>
@@ -107,6 +139,8 @@
       <h2>Measured in scroll, not time.</h2>
       <p>Every change is tied to scroll position, not a timer.</p>
       <p class="watch">In the clip: the scroll stops halfway and the reveal stops halfway with it, then runs backward when the scroll does.</p>
+      <p class="explains"><span>What it explains:</span>The reader stays in control. The change follows scroll position, so it pauses and reverses with the scroll.</p>
+      <p class="ask"><span>Ask your AI:</span><code>Drive every change from scroll position, not a timer, so stopping or reversing the scroll stops or reverses the change.</code></p>
     </div>
     <figure><video src="clips/04-measured-in-scroll.mp4" poster="clips/04-measured-in-scroll.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: a reveal pauses and reverses exactly with the scroll"></video></figure>
   </section>
@@ -117,6 +151,8 @@
       <h2>If a thumb can outrun it, it never hides content.</h2>
       <p>On a fast flick, every reveal snaps to its finished, readable state.</p>
       <p class="watch">In the clip: a slow drag, then a fast flick. Everything lands finished. Motion sits on top of the content; it never decides when you get to read it.</p>
+      <p class="explains"><span>What it explains:</span>Reading comes first. On a fast flick the page lands finished, so motion never decides when the content can be read.</p>
+      <p class="ask"><span>Ask your AI:</span><code>On a fast flick, snap every reveal to its finished, readable state. Never let motion hide content.</code></p>
     </div>
     <figure><video src="clips/05-thumb-outrun.mp4" poster="clips/05-thumb-outrun.jpg" muted loop playsinline controls preload="metadata" aria-label="Clip: after a fast flick every element is already finished and readable"></video></figure>
   </section>
