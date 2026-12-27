@@ -12,6 +12,8 @@ A single-page scroll motion study, first made November 22, 2026. Watch the 9-sec
 - **Measured in scroll, not time.** Every change is tied to scroll position, not a timer.
 - **If a thumb can outrun it, it never hides content.** On a fast flick, every reveal snaps to its finished, readable state. Motion sits on top of the content; it never decides when you get to read it.
 
+Every scroll section must have a defined start, end, and hand-off.
+
 ## The rules page
 
 `rules/` is a one-page guide to the five rules, each with its own short clip rendered from the study: https://scrollmotionstudies.github.io/scroll-study-water-steel/rules/
