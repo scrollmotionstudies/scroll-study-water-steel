@@ -16,6 +16,8 @@ A style menu hands you dozens of moods and effects. A rulebook sets limits: what
 
 A menu offers choices. A rulebook decides what is allowed.
 
+Side by side on the rules page, right under this section: an unnamed scroll template with generic timings against the five named Water & Steel rules (12s, 1080p, 60 fps). [side-by-side-named-rules.mp4](rules/clips/side-by-side-named-rules.mp4)
+
 ## The rules it follows
 
 - **Steel holds.** The product card is pinned and never moves. Its inner state steps rigidly, with no bounce or overshoot.
