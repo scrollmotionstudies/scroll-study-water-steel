@@ -40,6 +40,8 @@ Every scroll section must have a defined start, end, and hand-off.
 
 `rules/` is a one-page guide to the five rules, each with its own short clip rendered from the study: https://scrollmotionstudies.github.io/scroll-study-water-steel/rules/
 
+The system clip at the top of that page has a Dark / Light toggle. Dark is the default. Light plays the same 14.5-second sequence on a light canvas: [five-rules-system-light.mp4](rules/clips/five-rules-system-light.mp4).
+
 ## Files
 
 - `index.html` is the study itself, with no dependencies.
